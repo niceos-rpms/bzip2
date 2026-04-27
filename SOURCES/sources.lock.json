@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "bzip2-1.0.8.tar.gz",
+      "gost12": "3e6777dcf636e792f32e4af75baed9d177650268aa2fbf49a16c9309cb5d3209",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "bzip2-1.0.8.tar.gz",
+      "remote_url": "https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz",
+      "sha256": "ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269",
+      "size": 810029,
+      "token": "https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz",
+      "wanted": "bzip2-1.0.8.tar.gz"
+    },
+    {
+      "dst_name": "bzip2-1.0.8-install_docs-1.patch",
+      "gost12": "2a06f5c0b230a221bf5740b47130c2bd5db036e2d85a33bb9b63b01d7356f9ed",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "bzip2-1.0.8-install_docs-1.patch",
+      "remote_url": null,
+      "sha256": "35e3bbd9642af51fef2a8a83afba040d272da42d7e3a251d8e43255a7b496702",
+      "size": 1684,
+      "token": "bzip2-1.0.8-install_docs-1.patch",
+      "wanted": "bzip2-1.0.8-install_docs-1.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "bzip2",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.0.8-1",
+    "name": "bzip2",
+    "release": "1",
+    "version": "1.0.8"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "bzip2.spec",
+    "gost12": "96aeebdf58952aa0cc2bd07190abca0e40c1e3a84764059cd0f65c46b29ff232",
+    "preprocessed_sha256": "0b904517fb2d440cc56723f3befd0a417ce0d4cc13b28357fe91ae23e1c05907",
+    "sha256": "559af822d2cb82832f79a211d98b32041177bb810b6474201d3e6ee12a0219c5"
+  }
+}

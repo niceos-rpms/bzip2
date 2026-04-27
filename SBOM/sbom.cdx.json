@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.sourceware.org/bzip2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-4-Clause"
+          }
+        }
+      ],
+      "name": "bzip2",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "bzip2"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.0.8-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "559af822d2cb82832f79a211d98b32041177bb810b6474201d3e6ee12a0219c5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e66a7c03a4a01f45ab36a58193c7add35b84f0fed8ced6da722bf056654804cd"
+        }
+      ],
+      "purl": "pkg:rpm/bzip2@1.0.8-1",
+      "type": "library",
+      "version": "1.0.8-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269"
+        }
+      ],
+      "name": "bzip2-1.0.8.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "bzip2-1.0.8.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "35e3bbd9642af51fef2a8a83afba040d272da42d7e3a251d8e43255a7b496702"
+        }
+      ],
+      "name": "bzip2-1.0.8-install_docs-1.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "bzip2-1.0.8-install_docs-1.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "bzip2-1.0.8-install_docs-1.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.sourceware.org/bzip2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-4-Clause"
+          }
+        }
+      ],
+      "name": "bzip2",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "bzip2"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.0.8-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "559af822d2cb82832f79a211d98b32041177bb810b6474201d3e6ee12a0219c5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e66a7c03a4a01f45ab36a58193c7add35b84f0fed8ced6da722bf056654804cd"
+        }
+      ],
+      "purl": "pkg:rpm/bzip2@1.0.8-1",
+      "type": "library",
+      "version": "1.0.8-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

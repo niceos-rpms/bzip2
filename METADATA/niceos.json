@@ -1,0 +1,114 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:bzip2:bzip2:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Conflicts": [
+      "toybox < 0.8.2-2"
+    ],
+    "Provides": [
+      "libbz2.so.1()(64bit)"
+    ],
+    "Requires": [
+      "bzip2 = 1.0.8-1",
+      "bzip2-libs = 1.0.8-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/bzip2@1.0.8-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "e66a7c03a4a01f45ab36a58193c7add35b84f0fed8ced6da722bf056654804cd",
+  "metadata_format": 2,
+  "package_dir": "bzip2",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/bzip2.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "bzip2-1.0.8.tar.gz",
+        "gost12": "3e6777dcf636e792f32e4af75baed9d177650268aa2fbf49a16c9309cb5d3209",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "bzip2-1.0.8.tar.gz",
+        "remote_url": "https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz",
+        "sha256": "ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269",
+        "size": 810029,
+        "token": "https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz",
+        "wanted": "bzip2-1.0.8.tar.gz"
+      },
+      {
+        "dst_name": "bzip2-1.0.8-install_docs-1.patch",
+        "gost12": "2a06f5c0b230a221bf5740b47130c2bd5db036e2d85a33bb9b63b01d7356f9ed",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "bzip2-1.0.8-install_docs-1.patch",
+        "remote_url": null,
+        "sha256": "35e3bbd9642af51fef2a8a83afba040d272da42d7e3a251d8e43255a7b496702",
+        "size": 1684,
+        "token": "bzip2-1.0.8-install_docs-1.patch",
+        "wanted": "bzip2-1.0.8-install_docs-1.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 1,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.0.8-1",
+    "gost12": "96aeebdf58952aa0cc2bd07190abca0e40c1e3a84764059cd0f65c46b29ff232",
+    "license": "BSD-4-Clause",
+    "name_tag": "bzip2",
+    "preprocessed_sha256": "0b904517fb2d440cc56723f3befd0a417ce0d4cc13b28357fe91ae23e1c05907",
+    "release": "1",
+    "sha256": "559af822d2cb82832f79a211d98b32041177bb810b6474201d3e6ee12a0219c5",
+    "summary": "High-performance data compression utility",
+    "url": "https://www.sourceware.org/bzip2",
+    "version": "1.0.8"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "sourceware.org",
+      "www.sourceware.org"
+    ]
+  }
+}
